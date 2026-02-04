@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sorry Palchin 💗</title>
+  <style>
+    body{
+      margin:0;
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background:#ffc0cb;
+      font-family: Arial, sans-serif;
+    }
+    .popup{
+      background:#fff;
+      padding:30px;
+      border-radius:22px;
+      text-align:center;
+      width:360px;
+      box-shadow:0 15px 35px rgba(0,0,0,0.25);
+      animation: pop 0.6s ease;
+    }
+    @keyframes pop{
+      0%{transform:scale(0.4);opacity:0;}
+      100%{transform:scale(1);opacity:1;}
+    }
+    h2{color:#ff4d6d;}
+    p{line-height:1.6;}
+    button{
+      margin:10px;
+      padding:10px 20px;
+      border:none;
+      border-radius:14px;
+      font-weight:bold;
+      cursor:pointer;
+    }
+    .ok{background:#8fd39d;color:white;}
+    .angry{background:#ff6b6b;color:white;}
+  </style>
+</head>
+<body>
+
+  <div class="popup" id="box">
+    <h2>🥺 I’m really really sorry Palchin 👉👈</h2>
+    <p>
+      I just want you to know one thing…<br>
+      my sorry comes straight from my heart 💗👉👈
+    </p>
+    <button class="ok" onclick="okMsg()">It’s ok 🫶</button>
+    <button class="angry" onclick="angryMsg()">I’m still angry 😠</button>
+  </div>
+
+  <script>
+    function okMsg(){
+      document.getElementById("box").innerHTML = `
+      <h2>💖 I’m really sorry Palchin 👉👈</h2>
+      <p>
+        Thank you for even clicking this 🥺<br><br>
+        I just want to say that my apology is real, deep,
+        and filled with regret 👉👈<br><br>
+        I know I made you feel bad and that hurts me more
+        than I can explain 💔<br><br>
+        I never wanted to be the reason for your sadness.
+        I just want you to know that you truly matter to me,
+        more than words, more than explanations 💗👉👈<br><br>
+        I’m really, honestly, deeply sorry for everything.
+      </p>`;
+    }
+
+    function angryMsg(){
+      document.getElementById("box").innerHTML = `
+      <h2>🥺 I’m really sorry Palchin 👉👈</h2>
+      <p>
+        I can see that you’re still angry,
+        and honestly… I understand 😞👉👈<br><br>
+        But please believe me when I say this —
+        I never wanted to hurt you or make you feel this way 💔<br><br>
+        If I could go back and fix things,
+        I would do it without thinking twice.<br><br>
+        I’m really sorry if my actions or words
+        made you feel ignored, upset, or broken inside 🥺👉👈<br><br>
+        Even if you’re angry right now,
+        my apology doesn’t change —
+        I’m still really sorry, from my heart 💗👉👈
+      </p>`;
+    }
+  </script>
+
+</body>
+</html>
